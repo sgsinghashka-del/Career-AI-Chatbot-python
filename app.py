@@ -6,9 +6,6 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-# ✅ DEBUG CHECK (ADD THIS LINE HERE)
-print("API Key Loaded:", os.getenv("OPENAI_API_KEY") is not None)
-
 # Initialize OpenAI client
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
