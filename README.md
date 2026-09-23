@@ -22,7 +22,7 @@
 
 ## 🎯 Find the career path that fits you
 
-Career planning should feel less like guessing and more like progressing. **Career AI Platform** turns your career profile, resume, skills, and goals into practical guidance through a focused, chat-style experience.
+Career planning should feel less like guessing and more like progressing. **Career AI Platform** turns your career profile, resume, skills, and goals into practical guidance through a focused, chat-driven workflow.
 
 Whether you are exploring your first role, changing industries, or planning your next promotion, the platform helps you understand **where you are, where you want to go, and what to do next**.
 
@@ -89,38 +89,27 @@ SQLite stores user profiles and chat history locally, making the project simple 
 
 ## 🖼️ Product tour
 
-The repository currently does not include screenshot assets. To display screenshots here, add the following files under `docs/screenshots/`:
-
-```text
-docs/screenshots/
-├── login.png
-├── career-chatbot.png
-├── resume-analyzer.png
-├── skill-gap-analysis.png
-└── career-path-visualization.png
-```
-
-Then use the following sections in this README:
+This repository includes local SVG placeholder mockups so the product tour renders correctly in GitHub even before real screenshots are added.
 
 ### Login & profile setup
 
-![Career AI login screen](docs/screenshots/login.png)
+![Career AI login screen](docs/screenshots/login.svg)
 
 ### Career AI chatbot
 
-![Career AI chatbot](docs/screenshots/career-chatbot.png)
+![Career AI chatbot](docs/screenshots/career-chatbot.svg)
 
 ### Resume analyzer
 
-![Resume analyzer](docs/screenshots/resume-analyzer.png)
+![Resume analyzer](docs/screenshots/resume-analyzer.svg)
 
 ### Skill-gap analysis
 
-![Skill-gap analysis](docs/screenshots/skill-gap-analysis.png)
+![Skill-gap analysis](docs/screenshots/skill-gap-analysis.svg)
 
 ### Career-path visualization
 
-![Career-path visualization](docs/screenshots/career-path-visualization.png)
+![Career-path visualization](docs/screenshots/career-path-visualization.svg)
 
 ---
 
@@ -176,7 +165,7 @@ The offline application is designed for demos, testing, secure environments, and
              ┌──────▼──────┐             ┌──────▼──────┐
              │   AI Mode   │             │ Offline Mode │
              │ OpenAI API  │             │ Rule Engine  │
-             └──────┬──────┘             └──────┬──────┘
+             └──────┬──────┘             └──────┬───���──┘
                     │                           │
                     └─────────────┬─────────────┘
                                   │

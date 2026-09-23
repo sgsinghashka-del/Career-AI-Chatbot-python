@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Skill Gap Analysis Mockup</title>
+  <desc id="desc">Placeholder skill gap dashboard for the Career AI platform.</desc>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <rect x="70" y="60" width="1060" height="580" rx="24" fill="#ffffff" stroke="#dbeafe"/>
+  <rect x="100" y="100" width="220" height="500" rx="20" fill="#111827"/>
+  <rect x="130" y="142" width="150" height="18" rx="9" fill="#dbeafe"/>
+  <rect x="130" y="190" width="120" height="14" rx="7" fill="#374151"/>
+  <rect x="130" y="228" width="140" height="14" rx="7" fill="#374151"/>
+  <rect x="130" y="266" width="110" height="14" rx="7" fill="#374151"/>
+  <rect x="400" y="108" width="620" height="170" rx="20" fill="#eef2ff"/>
+  <text x="432" y="170" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b">Skill gap analysis</text>
+  <text x="432" y="210" font-family="Arial, sans-serif" font-size="16" fill="#475569">Target role: Data Analyst</text>
+  <rect x="430" y="250" width="100" height="12" rx="6" fill="#c7d2fe"/>
+  <rect x="540" y="250" width="140" height="12" rx="6" fill="#a5b4fc"/>
+  <rect x="690" y="250" width="170" height="12" rx="6" fill="#8b5cf6"/>
+  <rect x="430" y="310" width="520" height="240" rx="18" fill="#f1f5f9"/>
+  <rect x="470" y="348" width="140" height="160" rx="18" fill="#dbeafe"/>
+  <rect x="635" y="348" width="140" height="160" rx="18" fill="#c7d2fe"/>
+  <rect x="800" y="348" width="120" height="160" rx="18" fill="#e9d5ff"/>
+  <text x="512" y="506" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">SQL</text>
+  <text x="676" y="506" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#4f46e5">Python</text>
+  <text x="828" y="506" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed">Visualization</text>
+</svg>

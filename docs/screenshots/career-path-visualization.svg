@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Career Path Visualization Mockup</title>
+  <desc id="desc">Placeholder career path visualization for the Career AI platform.</desc>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <rect x="50" y="50" width="1100" height="600" rx="24" fill="#ffffff" stroke="#dbeafe"/>
+  <text x="90" y="118" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Career path</text>
+  <rect x="90" y="160" width="180" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="90" y="190" width="140" height="14" rx="7" fill="#e2e8f0"/>
+  <line x1="250" y1="360" x2="1020" y2="360" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="320" cy="360" r="26" fill="#60a5fa"/>
+  <circle cx="500" cy="360" r="26" fill="#3b82f6"/>
+  <circle cx="680" cy="360" r="26" fill="#2563eb"/>
+  <circle cx="860" cy="360" r="26" fill="#1d4ed8"/>
+  <circle cx="1030" cy="360" r="26" fill="#1e3a8a"/>
+  <path d="M320,360 L500,360 L680,360 L860,360 L1030,360" stroke="#93c5fd" stroke-width="6" fill="none"/>
+  <rect x="285" y="250" width="80" height="48" rx="12" fill="#eff6ff"/>
+  <rect x="470" y="250" width="80" height="48" rx="12" fill="#dbeafe"/>
+  <rect x="650" y="250" width="80" height="48" rx="12" fill="#bfdbfe"/>
+  <rect x="830" y="250" width="80" height="48" rx="12" fill="#93c5fd"/>
+  <rect x="1000" y="250" width="80" height="48" rx="12" fill="#60a5fa"/>
+  <text x="292" y="282" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Junior</text>
+  <text x="478" y="282" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Analyst</text>
+  <text x="660" y="282" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Senior</text>
+  <text x="838" y="282" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Lead</text>
+  <text x="1014" y="282" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Manager</text>
+  <rect x="160" y="440" width="880" height="110" rx="18" fill="#eff6ff"/>
+  <text x="190" y="490" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1e293b">Next milestone: build portfolio + SQL + data storytelling</text>
+  <text x="190" y="522" font-family="Arial, sans-serif" font-size="16" fill="#475569">Recommended next 6 months</text>
+</svg>
